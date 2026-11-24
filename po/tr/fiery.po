@@ -1,13 +1,13 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the maui-sol package.
 #
-# SPDX-FileCopyrightText: 2022, 2023, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2023, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-sol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-03-09 22:23+0300\n"
+"PO-Revision-Date: 2026-11-23 17:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: src/main.cpp:36
 #, kde-format
@@ -222,7 +222,7 @@ msgstr "Ara veya URL gir"
 #: src/views/browser/BrowserView.qml:149
 #, kde-format
 msgid "Search on default search engine"
-msgstr "Öntanımlı arama motoruyla ara"
+msgstr "Varsayılan arama motoruyla ara"
 
 #: src/views/browser/BrowserView.qml:165
 #, kde-format
@@ -379,7 +379,7 @@ msgstr "Arama Motoru"
 #: src/views/widgets/SettingsDialog.qml:123
 #, kde-format
 msgid "Engine to be use for default searching content."
-msgstr "Öntanımlı arama bağlamı için kullanılacak motor."
+msgstr "Varsayılan arama bağlamı için kullanılacak motor."
 
 #: src/views/widgets/SettingsDialog.qml:138
 #, kde-format
@@ -530,7 +530,7 @@ msgid ""
 "By default, HTTPS pages cannot run JavaScript, CSS, plugins or web-sockets "
 "from HTTP URLs."
 msgstr ""
-"Öntanımlı olarak HTTPS sayfaları, HTTP URL’lerinden JavaScript, CSS, "
+"Varsayılan olarak HTTPS sayfaları, HTTP URL’lerinden JavaScript, CSS, "
 "eklentiler veya web yuvalarını çalıştıramazlar."
 
 #: src/views/widgets/SettingsDialog.qml:358
