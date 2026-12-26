@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the maui-fiery package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-fiery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-02-04 20:29+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -46,7 +47,7 @@ msgstr "Lejupielāde ir pabeigta"
 #: src/main.qml:123
 #, kde-format
 msgid "File has been saved."
-msgstr "Datne ir saglabāta"
+msgstr "Datne ir saglabāta."
 
 #: src/main.qml:141
 #, kde-format
@@ -56,7 +57,7 @@ msgstr "Vai vēlaties lejupielādēt un saglabāt šo datni?"
 #: src/views/AppView.qml:42
 #, kde-format
 msgid "Home"
-msgstr "Mājas"
+msgstr "Sākums"
 
 #: src/views/AppView.qml:50
 #, kde-format
@@ -68,12 +69,12 @@ msgstr "Nesenās"
 #: src/views/widgets/SettingsDialog.qml:134
 #, kde-format
 msgid "Downloads"
-msgstr "Lejupielādēts"
+msgstr "Lejupielādes"
 
 #: src/views/AppView.qml:99
 #, kde-format
 msgid "Your downloads will be listed in here."
-msgstr "Te būs redzamas jūsu lejupielādes"
+msgstr "Te būs redzamas jūsu lejupielādes."
 
 #: src/views/AppView.qml:121 src/views/browser/ActionsMenu.qml:200
 #, kde-format
@@ -163,7 +164,7 @@ msgstr "Atskaņot"
 #: src/views/browser/ActionsMenu.qml:209
 #, kde-format
 msgid "Unmute"
-msgstr "Noņemt klusumu"
+msgstr "Ieslēgt skaņu"
 
 #: src/views/browser/ActionsMenu.qml:210
 #, kde-format
@@ -278,7 +279,7 @@ msgstr "Vēsture"
 #: src/views/browser/BrowserView.qml:445
 #, kde-format
 msgid "Find In Page"
-msgstr "Atrast lapā"
+msgstr "Meklēt lapā"
 
 #: src/views/browser/BrowserView.qml:455
 #, kde-format
@@ -298,7 +299,7 @@ msgstr "Navigācija"
 #: src/views/widgets/SettingsDialog.qml:14
 #, kde-format
 msgid "Configure the app basic navigation features."
-msgstr "Konfigurēt programmas pamata navigācijas iespējas."
+msgstr "Konfigurēt lietotnes pamata navigācijas iespējas."
 
 #: src/views/widgets/SettingsDialog.qml:19
 #, kde-format
@@ -338,13 +339,13 @@ msgstr "Hipersaišu auditēšana"
 #: src/views/widgets/SettingsDialog.qml:62
 #, kde-format
 msgid "Enables support for the ping attribute for hyperlinks."
-msgstr "Ieslēdz atbalstu hipersaišu pinga atribūtam"
+msgstr "Ieslēdz atbalstu hipersaišu pinga atribūtam."
 
 #: src/views/widgets/SettingsDialog.qml:76
 #: src/views/widgets/SettingsDialog.qml:106
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/views/widgets/SettingsDialog.qml:77
 #, kde-format
@@ -365,7 +366,7 @@ msgstr "Konfigurēt pārlūka spraudņus un iespējas."
 #: src/views/widgets/SettingsDialog.qml:110
 #, kde-format
 msgid "Home Page"
-msgstr "Mājaslapa"
+msgstr "Sākumlapa"
 
 #: src/views/widgets/SettingsDialog.qml:111
 #, kde-format
@@ -405,7 +406,7 @@ msgstr "Lejupielādēt datnes bez vaicāšanas."
 #: src/views/widgets/SettingsDialog.qml:179
 #, kde-format
 msgid "Accelerated 2D Canvas"
-msgstr "Paātrinātas 2D kanvas"
+msgstr "Paātrināts 2D audekls"
 
 #: src/views/widgets/SettingsDialog.qml:180
 #, kde-format
@@ -470,7 +471,7 @@ msgstr "„Javascript“ var piekļūt starpliktuvei"
 #, kde-format
 msgid "Allows JavaScript programs to read from or write to the clipboard."
 msgstr ""
-"Ļauj „JavaScript“ programmām nolasīt starpiktuves saturu un tajā rakstīt."
+"Ļauj „JavaScript“ programmām nolasīt starpliktuves saturu un tajā rakstīt."
 
 #: src/views/widgets/SettingsDialog.qml:275
 #, kde-format
@@ -490,7 +491,7 @@ msgstr "Atļaut logu aktivāciju no „JavaScript“"
 #: src/views/widgets/SettingsDialog.qml:290
 #, kde-format
 msgid "Allows the window.focus() method in JavaScript."
-msgstr "Ļauj „JavaScript“ „window.focus()“ metodi."
+msgstr "Atļauj „JavaScript“ metodi „window.focus()“."
 
 #: src/views/widgets/SettingsDialog.qml:307
 #: src/views/widgets/SettingsDialog.qml:323
@@ -508,7 +509,7 @@ msgstr ""
 #: src/views/widgets/SettingsDialog.qml:329
 #, kde-format
 msgid "Allow Geolocation On Insecure Origins"
-msgstr "Ļoti ģeolokāciju nedrošiem avotiem"
+msgstr "Atļaut ģeolokāciju nedrošos avotos"
 
 #: src/views/widgets/SettingsDialog.qml:330
 #, kde-format
@@ -563,12 +564,12 @@ msgstr "Lokālais saturs var piekļūt attālām URL"
 #: src/views/widgets/SettingsDialog.qml:387
 #, kde-format
 msgid "Allows locally loaded documents to access remote URLs."
-msgstr "Ļauj lokāli ielādēt dokumentus, lai piekļūtu attālām URL."
+msgstr "Ļauj lokāli ielādētiem dokumentiem piekļūt attāliem URL."
 
 #: src/views/widgets/SettingsDialog.qml:400
 #, kde-format
 msgid "Local Storage"
-msgstr "Ielādēt krātuvi"
+msgstr "Lokālā krātuve"
 
 #: src/views/widgets/SettingsDialog.qml:401
 #, kde-format
@@ -587,6 +588,6 @@ msgid ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 msgstr ""
-"„WebRTC“ ierobežo tikai līdz publiskām IP adresēm. Kad izslēgts „WebRTC“ var "
+"Ierobežo „WebRTC“ tikai ar publiskām IP adresēm. Kad izslēgts, „WebRTC“ var "
 "izmantot arī lokālā tīkla IP adreses, tomēr tādā gadījumā arī attālais "
 "resursdators var redzēt jūsu lokālo tīkla IP adresi."
